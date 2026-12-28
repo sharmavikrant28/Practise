@@ -1,4 +1,4 @@
-package dev.practise.arrays;
+package dev.practise.dsa;
 
 public class FindMissingNumber {
 
