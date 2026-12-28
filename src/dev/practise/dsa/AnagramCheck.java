@@ -3,7 +3,7 @@ package dev.practise.dsa;
 import java.util.HashMap;
 import java.util.Map;
 
-public class VerifyAnagramsCharactersFrequency {
+public class AnagramCheck {
 
     public static void main(String[] args) {
         String str1 = "aabb";
